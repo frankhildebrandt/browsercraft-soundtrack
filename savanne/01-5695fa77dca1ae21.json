@@ -1,0 +1,68 @@
+{
+  "biome": "savanne",
+  "slot": 1,
+  "id": "01-5695fa77dca1ae21",
+  "title": "Würfelwild · savanne 01 · Erstes Licht",
+  "duration": 58.0,
+  "songId": "49b8a5b7845f436d9ba459a9330580c8",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "01-5695fa77dca1ae21.mp3",
+  "sha256": "5695fa77dca1ae21bcfc58f225bd50e67c1198519abaf72931aad363940ecce1",
+  "generation": {
+    "createdAt": "2026-11-25T01:06:35.764026+00:00",
+    "caption": "quiet grassland chamber ambient, mellow thumb piano, bowed strings, soft hand drum, golden grass and scattered trees, first light, tentative sparse melody, warm clear tones, gentle opening, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "quiet grassland chamber ambient, mellow thumb piano, bowed strings, soft hand drum, golden grass and scattered trees, first light, tentative sparse melody, warm clear tones, gentle opening, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 1954964903,
+      "duration": 58.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 1954964903,
+      "lm_seed": 1954964903,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

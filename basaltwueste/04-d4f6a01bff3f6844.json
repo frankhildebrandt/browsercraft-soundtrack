@@ -1,0 +1,68 @@
+{
+  "biome": "basaltwueste",
+  "slot": 4,
+  "id": "04-d4f6a01bff3f6844",
+  "title": "Würfelwild · basaltwueste 04 · Weiter Blick",
+  "duration": 75.0,
+  "songId": "ab3941c4a73e4e17b0803ec5abad95a8",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "04-d4f6a01bff3f6844.mp3",
+  "sha256": "d4f6a01bff3f684449bd281e3dbe9aede6e0222b3f88f5c9411d90c38e8bb081",
+  "generation": {
+    "createdAt": "2026-11-25T04:31:08.664764+00:00",
+    "caption": "minimal desert ambient, bowed stone tones, low hand drum, prepared strings, cold black basalt and wide horizons, overlook, widening soft harmonies, long phrases, restrained and spacious, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "minimal desert ambient, bowed stone tones, low hand drum, prepared strings, cold black basalt and wide horizons, overlook, widening soft harmonies, long phrases, restrained and spacious, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 2492003866,
+      "duration": 75.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 2492003866,
+      "lm_seed": 2492003866,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

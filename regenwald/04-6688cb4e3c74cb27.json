@@ -1,0 +1,68 @@
+{
+  "biome": "regenwald",
+  "slot": 4,
+  "id": "04-6688cb4e3c74cb27",
+  "title": "Würfelwild · regenwald 04 · Weiter Blick",
+  "duration": 75.0,
+  "songId": "35c5ada01b744c26a77647919aafb344",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "04-6688cb4e3c74cb27.mp3",
+  "sha256": "6688cb4e3c74cb27a073f189f5fe07d6ac8f18c0e4afc01af85d5aa9dd952bcc",
+  "generation": {
+    "createdAt": "2026-11-25T05:21:53.818037+00:00",
+    "caption": "tropical forest ambient, mellow bamboo flute, gentle marimba, subtle hand percussion, wet broadleaf canopy, overlook, widening soft harmonies, long phrases, restrained and spacious, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "tropical forest ambient, mellow bamboo flute, gentle marimba, subtle hand percussion, wet broadleaf canopy, overlook, widening soft harmonies, long phrases, restrained and spacious, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 1420929675,
+      "duration": 75.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 1420929675,
+      "lm_seed": 1420929675,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,68 @@
+{
+  "biome": "frostfjord",
+  "slot": 5,
+  "id": "05-28e118ef70397a03",
+  "title": "Würfelwild · frostfjord 05 · Wetterwechsel · Neufassung 1",
+  "duration": 218.04,
+  "songId": "3ef5121f07774373af65a982bba3fcc3",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "05-28e118ef70397a03.mp3",
+  "sha256": "28e118ef70397a031db9528d5cb903338ce8d7a927d28db91fa72b58e1e4fb07",
+  "generation": {
+    "createdAt": "2026-11-27T01:17:01.851154+00:00",
+    "caption": "spacious arctic chamber, blue fjord walls, glass harmonics carries the theme, airy low flute accompanies, change of weather, shifting syncopation, unstable harmony opening into a settled closing phrase, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+    "parameters": {
+      "style": "spacious arctic chamber, blue fjord walls, glass harmonics carries the theme, airy low flute accompanies, change of weather, shifting syncopation, unstable harmony opening into a settled closing phrase, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 3921407178,
+      "duration": 359.8,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 3921407178,
+      "lm_seed": 3921407178,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

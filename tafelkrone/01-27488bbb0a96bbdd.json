@@ -1,0 +1,68 @@
+{
+  "biome": "tafelkrone",
+  "slot": 1,
+  "id": "01-27488bbb0a96bbdd",
+  "title": "Würfelwild · tafelkrone 01 · Erstes Licht",
+  "duration": 58.0,
+  "songId": "9c522a02a19541f0b8a6d6c003119bf7",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "01-27488bbb0a96bbdd.mp3",
+  "sha256": "27488bbb0a96bbdd5b7b787c8f12416453c86ed8944b4e0793185a5206d98d1e",
+  "generation": {
+    "createdAt": "2026-11-25T01:16:50.598408+00:00",
+    "caption": "mesa plateau ambient, sparse plucked strings, low flute, warm bell harmonics, sheer rock walls and tablelands, first light, tentative sparse melody, warm clear tones, gentle opening, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "mesa plateau ambient, sparse plucked strings, low flute, warm bell harmonics, sheer rock walls and tablelands, first light, tentative sparse melody, warm clear tones, gentle opening, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 3548888764,
+      "duration": 58.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 3548888764,
+      "lm_seed": 3548888764,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,68 @@
+{
+  "biome": "kelpkueste",
+  "slot": 2,
+  "id": "02-2b4c99cb9e68f041",
+  "title": "Würfelwild · kelpkueste 02 · Aufbruch · Neufassung 1",
+  "duration": 247.08,
+  "songId": "b9cc8e25fd7e4e959037fd808780ed32",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "02-2b4c99cb9e68f041.mp3",
+  "sha256": "2b4c99cb9e68f0416c180838e90187b4d3f110b8c1211714890dfe22bf230262",
+  "generation": {
+    "createdAt": "2026-11-28T00:56:04.934109+00:00",
+    "caption": "slow subaquatic, underwater kelp forest, soft harp droplets carries the theme, warm low cello accompanies, island arrival, travelling motif in a light 6/8 pulse, two contrasting phrases and a firm landing, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+    "parameters": {
+      "style": "slow subaquatic, underwater kelp forest, soft harp droplets carries the theme, warm low cello accompanies, island arrival, travelling motif in a light 6/8 pulse, two contrasting phrases and a firm landing, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 3490522533,
+      "duration": 359.8,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 3490522533,
+      "lm_seed": 3490522533,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

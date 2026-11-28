@@ -1,0 +1,68 @@
+{
+  "biome": "klippen",
+  "slot": 1,
+  "id": "01-a7632483fa5af18f",
+  "title": "Würfelwild · klippen 01 · Erstes Licht",
+  "duration": 58.0,
+  "songId": "e9d1539f34f448c9869a9cd75f8f1157",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "01-a7632483fa5af18f.mp3",
+  "sha256": "a7632483fa5af18fba927cbd15619d0afb6b597607f56375bd98fee6f24b12ed",
+  "generation": {
+    "createdAt": "2026-11-25T00:35:04.198988+00:00",
+    "caption": "coastal cliff ambient, breathy alto flute, hammered dulcimer, airy bowed strings, wind-carved chalk cliffs, first light, tentative sparse melody, warm clear tones, gentle opening, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "coastal cliff ambient, breathy alto flute, hammered dulcimer, airy bowed strings, wind-carved chalk cliffs, first light, tentative sparse melody, warm clear tones, gentle opening, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 1343362609,
+      "duration": 58.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 1343362609,
+      "lm_seed": 1343362609,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

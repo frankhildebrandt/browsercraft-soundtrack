@@ -1,0 +1,68 @@
+{
+  "biome": "rotbruch",
+  "slot": 4,
+  "id": "04-2922a7b2dd94828b",
+  "title": "Würfelwild · rotbruch 04 · Weiter Blick · Neufassung 1",
+  "duration": 119.08,
+  "songId": "6044c9100568413d9a2032d9ec8ecdcd",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "04-2922a7b2dd94828b.mp3",
+  "sha256": "2922a7b2dd94828b33e0a98de2374709a26ab53fe753d1f02a7f982298a8b12c",
+  "generation": {
+    "createdAt": "2026-11-27T01:39:19.376114+00:00",
+    "caption": "volcanic rift, rust-red rock and deep fissures, muffled stone drum carries the theme, low bowed bass accompanies, achievement, a clear rising fanfare developed into a celebratory chamber theme with a decisive cadence, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+    "parameters": {
+      "style": "volcanic rift, rust-red rock and deep fissures, muffled stone drum carries the theme, low bowed bass accompanies, achievement, a clear rising fanfare developed into a celebratory chamber theme with a decisive cadence, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 3134608363,
+      "duration": 359.8,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 3134608363,
+      "lm_seed": 3134608363,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

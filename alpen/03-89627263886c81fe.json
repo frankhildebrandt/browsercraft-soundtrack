@@ -1,0 +1,68 @@
+{
+  "biome": "alpen",
+  "slot": 3,
+  "id": "03-89627263886c81fe",
+  "title": "Würfelwild · alpen 03 · Stiller Winkel",
+  "duration": 62.0,
+  "songId": "aa49ee4c691548e68f685e17a06ac5b3",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "03-89627263886c81fe.mp3",
+  "sha256": "89627263886c81fee435fabf8fef573388db2428a92c300358db3e9c36e9d129",
+  "generation": {
+    "createdAt": "2026-11-25T03:01:10.528759+00:00",
+    "caption": "pastoral chamber ambient, fingerpicked alpine zither, bowed cello harmonics, sparse wooden flute, steep exposed ridges, sheltered resting spot, intimate solo instrument, pauses between notes, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "pastoral chamber ambient, fingerpicked alpine zither, bowed cello harmonics, sparse wooden flute, steep exposed ridges, sheltered resting spot, intimate solo instrument, pauses between notes, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 792235403,
+      "duration": 62.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 792235403,
+      "lm_seed": 792235403,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

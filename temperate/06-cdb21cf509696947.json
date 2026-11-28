@@ -1,0 +1,68 @@
+{
+  "biome": "temperate",
+  "slot": 6,
+  "id": "06-cdb21cf509696947",
+  "title": "Würfelwild · temperate 06 · Nachts",
+  "duration": 73.0,
+  "songId": "69b014f21a3b4945896b1efb7ef09a76",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "06-cdb21cf509696947.mp3",
+  "sha256": "cdb21cf509696947173ca9d240a52cda91910a27ea3c8b35ea45b4ef03a4c6dc",
+  "generation": {
+    "createdAt": "2026-11-25T07:23:26.172064+00:00",
+    "caption": "gentle exploration chamber ambient, acoustic guitar, felt piano, soft flute, meadow paths and quiet mixed woodland, quiet starlight, low registers and delicate harmonics, little pulse, background game score, soft dynamics, instrumental, no vocals",
+    "parameters": {
+      "style": "gentle exploration chamber ambient, acoustic guitar, felt piano, soft flute, meadow paths and quiet mixed woodland, quiet starlight, low registers and delicate harmonics, little pulse, background game score, soft dynamics, instrumental, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 359056908,
+      "duration": 73.0,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 359056908,
+      "lm_seed": 359056908,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,68 @@
+{
+  "biome": "mondseen",
+  "slot": 3,
+  "id": "03-d83fef398a80a8c3",
+  "title": "Würfelwild · mondseen 03 · Stiller Winkel · Neufassung 1",
+  "duration": 154.08,
+  "songId": "e1c37fc12e714f00aed2d6ed1cbe52c7",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "03-d83fef398a80a8c3.mp3",
+  "sha256": "d83fef398a80a8c352eea5de05630c00f5818181c2ee7d7a651d5a3b19a175d3",
+  "generation": {
+    "createdAt": "2026-11-27T05:39:15.708523+00:00",
+    "caption": "lunar lake, moonlit lakes and hanging gardens, softly pulsing cello harmonics carries the theme, silver celesta accompanies, return to the safe start point, short familiar motif, quiet call and response with breathing space, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+    "parameters": {
+      "style": "lunar lake, moonlit lakes and hanging gardens, softly pulsing cello harmonics carries the theme, silver celesta accompanies, return to the safe start point, short familiar motif, quiet call and response with breathing space, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 4189928122,
+      "duration": 359.8,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 4189928122,
+      "lm_seed": 4189928122,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

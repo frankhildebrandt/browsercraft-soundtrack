@@ -1,0 +1,68 @@
+{
+  "biome": "salzpfanne",
+  "slot": 6,
+  "id": "06-d7e89fc957e5ed7e",
+  "title": "Würfelwild · salzpfanne 06 · Nachts · Neufassung 1",
+  "duration": 188.8,
+  "songId": "946619ea40cd4c6299957a5baf4c956d",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "06-d7e89fc957e5ed7e.mp3",
+  "sha256": "d7e89fc957e5ed7edaa649d08e50793f8dc9331a8e39b6af527b712094de07a2",
+  "generation": {
+    "createdAt": "2026-11-27T06:03:46.357727+00:00",
+    "caption": "desert minimal, empty salt flats and mirage, dry bowed strings carries the theme, glass harmonics accompanies, nightfall, unmetered descending motif, restrained dynamics, a quiet last note with a natural tail, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+    "parameters": {
+      "style": "desert minimal, empty salt flats and mirage, dry bowed strings carries the theme, glass harmonics accompanies, nightfall, unmetered descending motif, restrained dynamics, a quiet last note with a natural tail, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 1817124249,
+      "duration": 359.8,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 1817124249,
+      "lm_seed": 1817124249,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}

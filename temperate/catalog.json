@@ -1,0 +1,38 @@
+[
+  {
+    "slot": 1,
+    "id": "01-d32a8d269039070d",
+    "title": "Würfelwild · temperate 01 · Erstes Licht",
+    "duration": 58.0
+  },
+  {
+    "slot": 2,
+    "id": "02-8812644f4686f91c",
+    "title": "Würfelwild · temperate 02 · Aufbruch",
+    "duration": 69.0
+  },
+  {
+    "slot": 3,
+    "id": "03-8f2f6510df4a0be9",
+    "title": "Würfelwild · temperate 03 · Stiller Winkel · Neufassung 1",
+    "duration": 197.8
+  },
+  {
+    "slot": 4,
+    "id": "04-f32c20e24077bf9a",
+    "title": "Würfelwild · temperate 04 · Weiter Blick · Neufassung 1",
+    "duration": 61.84
+  },
+  {
+    "slot": 5,
+    "id": "05-11a952df1ba124b1",
+    "title": "Würfelwild · temperate 05 · Wetterwechsel · Neufassung 1",
+    "duration": 92.92
+  },
+  {
+    "slot": 6,
+    "id": "06-cdb21cf509696947",
+    "title": "Würfelwild · temperate 06 · Nachts",
+    "duration": 73.0
+  }
+]

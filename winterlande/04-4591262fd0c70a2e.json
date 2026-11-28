@@ -1,0 +1,68 @@
+{
+  "biome": "winterlande",
+  "slot": 4,
+  "id": "04-4591262fd0c70a2e",
+  "title": "Würfelwild · winterlande 04 · Weiter Blick · Neufassung 1",
+  "duration": 153.32,
+  "songId": "87d241b879ee476cafecdb578aa41f90",
+  "model": "yue2/YuE2-3B-BF16.gguf",
+  "file": "04-4591262fd0c70a2e.mp3",
+  "sha256": "4591262fd0c70a2e9c0ecd6e1b0c3f6c0abe7888ec0aea9135d0eab449ad1efd",
+  "generation": {
+    "createdAt": "2026-11-28T03:48:20.260347+00:00",
+    "caption": "snowfield chamber, still woods and snowfall, soft celesta carries the theme, felt piano accompanies, achievement, a clear rising fanfare developed into a celebratory chamber theme with a decisive cadence, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+    "parameters": {
+      "style": "snowfield chamber, still woods and snowfall, soft celesta carries the theme, felt piano accompanies, achievement, a clear rising fanfare developed into a celebratory chamber theme with a decisive cadence, self-contained instrumental game cue, let the musical form determine the length, resolve the final phrase before the time limit and let the instruments decay naturally, no vocals",
+      "prompt": "",
+      "lyrics": "[Instrumental]",
+      "instrumental": true,
+      "seed": 3775786461,
+      "duration": 359.8,
+      "variants": 1,
+      "inference_steps": 0,
+      "bpm": 0,
+      "keyscale": "",
+      "timesignature": "",
+      "lm_temperature": null,
+      "vocal_language": "",
+      "keep_caption": true
+    },
+    "model": {
+      "provider": "yue2",
+      "model_revision": "1a96eca688d6ae5d7f0feb88573fec89920fcd19",
+      "runtime": "yue2.cpp",
+      "runtime_revision": "e646d5228911ae1b81ac2a261115a255848ce85f"
+    },
+    "modelFiles": [
+      {
+        "file": "yue2/YuE2-3B-BF16.gguf",
+        "sha256": "668ca9ffa4622449916aae5068b5737363e7ec186a824cd3d7a1a8a95269f166",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-3B-BF16.gguf"
+        }
+      },
+      {
+        "file": "yue2/YuE2-Vae-F32.gguf",
+        "sha256": "93e49dfb1970e89ad64cacb17cf13b5d05f6bb30ef7ed3adae3050bcb728638a",
+        "source": {
+          "repository": "Serveurperso/YuE2-GGUF",
+          "revision": "e630f2b8f6aedf8254c3186438633c1b5eeaf80a",
+          "path": "YuE2-Vae-F32.gguf"
+        }
+      }
+    ],
+    "render": {
+      "seed": 3775786461,
+      "lm_seed": 3775786461,
+      "effective_inference_steps": 32,
+      "backend": "metal",
+      "output_format": "wav16",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "referenceAudio": false
+  },
+  "license": "CC-BY-4.0"
+}
